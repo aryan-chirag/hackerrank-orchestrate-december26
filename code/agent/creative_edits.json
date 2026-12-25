@@ -1,0 +1,176 @@
+{
+ "about": "Creative edits for explicit creative asks ('revise the next creative', 'propose a next edit', 'controlled next test', 'audience-message test', 'next edit ... inside the clearance', 'next test inside the approved language'). Written on 2026-12-13 from the request, the ad copy, the campaign brief, the signed handoff in force and the media: images viewed directly from dataset/media and videos inspected as frames extracted locally with ffmpeg (timestamps are approximate). No model API was called. Each edit changes only the element the case's proposed test already varies and names what must stay fixed. case_482 (ad_102) is deliberately absent: its copy is identical to the converting ad_101, so no copy edit is supported by the evidence.",
+ "edits": [
+  {
+   "ad_variant_id": "ad_46",
+   "element": "copy",
+   "ask": "revise the next creative",
+   "proposed_change": "Replace the second sentence, 'Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you'll need to make.', with 'Download the NVIDIA DGX AI factory guide to weigh the systems and capacity choices for your build.' Keep the opening question 'Planning an AI factory?', the image and the 'Learn more' button unchanged.",
+   "reason": "The counted outcome is a confirmed download of the assigned guide, and the brief targets architects evaluating enterprise AI capacity. ad_46's copy asks people to read an overview and never asks for the download; ad_47, which says 'Download the NVIDIA DGX guide' and names capacity, recorded confirmed downloads in the same placement.",
+   "source_id": "ad_47",
+   "reference": "Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make."
+  },
+  {
+   "ad_variant_id": "ad_58",
+   "element": "copy",
+   "ask": "revise the next creative",
+   "proposed_change": "Replace the second line, 'Open on the calendar', with 'Check it goes live on both test channels'. Keep the first line 'Schedule a test post' unchanged; this text-only ad has no media to change.",
+   "reason": "A workspace counts only when its first announcement is confirmed live on both assigned channels, and the limit is on two-channel publication failures. ad_58's second line points to the calendar, not to publication; ad_61, which points to the scheduled post preview and a scheduling checklist, recorded confirmed cross-posts.",
+   "source_id": "ad_61",
+   "reference": "Open on the calendar"
+  },
+  {
+   "ad_variant_id": "ad_54",
+   "element": "copy",
+   "ask": "revise the next creative",
+   "proposed_change": "Rewrite the second sentence as a demo invitation: 'See in a live demo how Ramp Token Spend Management traces AI costs to the people and projects behind them.' Keep the opening question 'Need to know which teams own your AI spend?', the image and the 'Learn More' button.",
+   "reason": "The counted outcome is an attended Token Spend Management demo, and ad_54's copy never mentions a demo. ad_55, which ends 'Explore it in a demo', recorded attended demos in the same placement. Naming the demo also sets the expectation behind the no-show limit.",
+   "source_id": "ad_55",
+   "reference": "See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them."
+  },
+  {
+   "ad_variant_id": "ad_113",
+   "element": "video opening",
+   "ask": "revise the next creative",
+   "proposed_change": "Cut the opening hook (0:00-about 0:05: 'Still sorting shifts in the group chat?' over group-chat bubbles, then the typed prompt) so the video opens on the finished 'This week' shift-schedule app it currently reaches at about 0:05.6, then keep the rest in order. Keep the copy ('verify that the required workflow works, then publish it and check the URL') and the end card unchanged.",
+   "reason": "ad_113's copy is about sharing a first working, verified project, but its first five seconds show a problem and a prompt, not a working app. ad_114 runs the same video with different copy and converts, so the opening is not proven to be the cause; this test isolates it.",
+   "source_id": "ad_113",
+   "reference": "0:00-0:05 hook and prompt; working app from about 0:05.6"
+  },
+  {
+   "ad_variant_id": "ad_28",
+   "element": "copy",
+   "ask": "revise the next creative",
+   "proposed_change": "Replace the second sentence, 'Review the terms before transferring your numbers.', with 'Check that all four phones are unlocked and compatible before you move your numbers.' Keep the first sentence (four eligible phones, the advertised AT&T unlimited plan), the image and the 'Shop Now' button.",
+   "reason": "The brief limits the promotion to households with four eligible, compatible, unlocked phones, and a household counts only when all four lines are active and the transfers complete; the limit is on number-transfer failures. ad_28 leaves compatibility to the terms, while ad_29, which asks households to check which unlocked phones work before switching, recorded qualifying households.",
+   "source_id": "ad_29",
+   "reference": "Review the terms before transferring your numbers."
+  },
+  {
+   "ad_variant_id": "ad_75",
+   "element": "copy",
+   "ask": "revise the next creative",
+   "proposed_change": "Replace the second sentence, 'Get a closer look at the van before you book a test drive.', with 'Book a Kangoo E-Tech electric test drive with a participating Renault dealer.' Keep the opening question 'Could the Kangoo E-Tech electric work for your next route?', the image and the 'Learn More' button.",
+   "reason": "The counted outcome is an attended test drive in the featured trim at a participating dealer. ad_75's copy defers the booking ('before you book'); ad_76, which asks people to book with a participating Renault dealer, recorded attended test drives in the same placement.",
+   "source_id": "ad_76",
+   "reference": "Get a closer look at the van before you book a test drive."
+  },
+  {
+   "ad_variant_id": "ad_135",
+   "element": "video opening",
+   "ask": "revise the next creative",
+   "proposed_change": "Replace the first seconds (a man in a green sweater seated at a table, glancing off-camera, with no product or task on screen) with a text card naming the task: 'Open the starter exercise: review one agent change that passes the tests.' Then continue with the existing talking-head footage and the Cursor end card (about 0:24 onward). Keep the copy and the 'Open the starter exercise' button.",
+   "reason": "A review counts only when the assigned change passes the exercise tests and the review is submitted. The current opening shows neither the exercise nor a test, and the task appears only in the button. ad_136's copy, which names the starter repository and the passing tests, recorded submitted reviews.",
+   "source_id": "ad_135",
+   "reference": "0:00-about 0:03, seated man in a green sweater, no product shown"
+  },
+  {
+   "ad_variant_id": "ad_21",
+   "element": "video opening",
+   "ask": "revise the next creative",
+   "proposed_change": "Start on the postal worker holding the 'Send a free gift secretly' sign (from about 0:01), dropping the first second where the Cadbury Secret Santa blind is still lowered. In the opening, add the step that now appears only in the legal line, 'Scan the QR code at a participating poster'. Keep the Postal Service set, the sign, the legal line and the copy.",
+   "reason": "A claim counts once an eligible participant completes the flow, which starts by scanning the QR code on a participating poster; the limit is on claims rejected for ineligible areas. In the 6-second cut the action appears only in small legal type ('Scan QR code'). ad_23 carries the same copy over a different video and recorded confirmed claims.",
+   "source_id": "ad_21",
+   "reference": "0:00-about 0:01 lowered blind; 'Send a free gift secretly' sign from about 0:01"
+  },
+  {
+   "ad_variant_id": "ad_107",
+   "element": "video opening",
+   "ask": "revise the next creative",
+   "proposed_change": "Open on the Payment Link screens the video now reaches only later, the Buy button screen (about 0:11) and the phone showing a buy.stripe.com/test_ link (about 0:17), instead of the presenter speaking to camera with the caption 'BUSINESS,'. Keep the voiceover, the copy ('Try the Payment Link workflow in test mode…') and the 'Sign Up' button.",
+   "reason": "The counted outcome is a first completed checkout on the assigned Payment Link in test mode, and the limit is on live-mode misrouting. The video already shows a test-mode link, but not until about 17 seconds in; opening on it shows the exact test-mode step the copy asks for.",
+   "source_id": "ad_107",
+   "reference": "0:00 presenter, caption 'BUSINESS,'; test-mode link on phone about 0:17"
+  },
+  {
+   "ad_variant_id": "ad_219",
+   "element": "still image",
+   "ask": "propose a next edit",
+   "proposed_change": "Keep the shoe exactly as served (the white upper and the contrasting navy Swoosh, side profile on a white background). Change only the framing: crop in so the shoe fills most of the square; it now sits in the middle band with wide empty white space above it. Keep the copy 'See available sizes for the Nike Air Monarch IV before ordering.' and the 'Shop Now' button.",
+   "reason": "The signed handoff in force requires that SKU presentation, so the shoe and its colours cannot change; the framing is the one visual element left open. A larger shoe keeps the white upper and the contrasting navy Swoosh clearly visible, which is what the sign-off checks.",
+   "source_id": "ad-limit_927",
+   "reference": "side-profile shoe on white, wide white margin above"
+  },
+  {
+   "ad_variant_id": "ad_218",
+   "element": "still image",
+   "ask": "propose a next edit",
+   "proposed_change": "Keep the shoe exactly as served (the all-black upper, black Swoosh and black sole, side profile on a white background). Change only the framing: crop in so the shoe fills most of the square; it now sits in the middle band with wide empty white space above it. Keep the copy 'See available sizes for the Nike Air Monarch IV before ordering.' and the 'Shop Now' button.",
+   "reason": "The signed handoff in force requires that SKU presentation, so the shoe and its colours cannot change; the framing is the one visual element left open. A larger shoe keeps the all-black upper, black Swoosh and black sole clearly visible, which is what the sign-off checks.",
+   "source_id": "ad-limit_934",
+   "reference": "side-profile shoe on white, wide white margin above"
+  },
+  {
+   "ad_variant_id": "ad_214",
+   "element": "still image",
+   "ask": "controlled next test",
+   "proposed_change": "Keep the dark device hero (black back with the camera block, and the front) exactly as served. Add one line of on-image text in the empty white space, taken from the copy: 'Check your current phone model and condition'. Keep the caption and the 'Check trade-in value' button.",
+   "reason": "In the signed handoff in force, the dark device hero is the cleared version and a silver front-and-back render is not approved, so the device cannot change. The image carries no text, so the model-and-condition check that drives a verified estimate and the invalid-estimate limit reaches viewers only through the caption.",
+   "source_id": "ad-limit_903",
+   "reference": "two-device render, no on-image text"
+  },
+  {
+   "ad_variant_id": "ad_215",
+   "element": "still image",
+   "ask": "controlled next test",
+   "proposed_change": "Keep the light silver device hero (silver back with the camera block, and the front) exactly as served. Add one line of on-image text in the empty white space, taken from the copy: 'Check your current phone model and condition'. Keep the caption and the 'Check trade-in value' button.",
+   "reason": "In the signed handoff in force, the slot is cleared for the light silver device hero, matched to the visible finish, so the device cannot change. The image carries no text, so the model-and-condition check that drives a verified estimate and the invalid-estimate limit reaches viewers only through the caption.",
+   "source_id": "ad-limit_910",
+   "reference": "two-device render, no on-image text"
+  },
+  {
+   "ad_variant_id": "ad_211",
+   "element": "still image",
+   "ask": "audience-message test",
+   "proposed_change": "Change only the on-image subline 'Platform engineering tips for a growing API footprint.' to 'For engineering teams with a growing API footprint.' Keep the Postman logo, the headline 'A faster way to tame API sprawl.', the general 'API Platform Engineering: From API Sprawl to Governed by Default' cover, the 'Read the guide' button art, the caption and the 'Download' button.",
+   "reason": "The request asks for a clean audience-message test. In the signed handoff in force, the visible cover must be the general edition with no 'for Financial Services' label, so the cover is locked; the subline is the only audience-facing text left open.",
+   "source_id": "ad-limit_879",
+   "reference": "Platform engineering tips for a growing API footprint."
+  },
+  {
+   "ad_variant_id": "ad_210",
+   "element": "still image",
+   "ask": "audience-message test",
+   "proposed_change": "Change only the on-image subline 'Platform engineering tips for a growing API footprint.' to 'Platform engineering tips for financial-services API teams.' Keep the Postman logo, the headline 'A faster way to tame API sprawl.', the 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default' cover, with the edition name visible, the 'Read the guide' button art, the caption and the 'Download' button.",
+   "reason": "The request asks for a clean audience-message test. In the signed handoff in force, only the financial-services PDF and its matching cover are cleared, with the edition name visible, so the cover is locked; the subline is the only audience-facing text left open.",
+   "source_id": "ad-limit_886",
+   "reference": "Platform engineering tips for a growing API footprint."
+  },
+  {
+   "ad_variant_id": "ad_213",
+   "element": "still image",
+   "ask": "next edit that can be tested inside the clearance",
+   "proposed_change": "Keep the headline 'Anchoring furniture keeps homes safer' and the parent holding a drill with a child playing near the white dresser as served. Add one on-image line in the empty grey area, 'Check your dresser model first', taken from the caption. Keep the caption 'Check your dresser model before you request IKEA's free wall-anchoring kit.' and the 'Learn More' button.",
+   "reason": "In the signed handoff in force, the slot needs the written anchoring safety headline and model-check caption and must not show the demonstration-only tilt visual, so the scene is locked. The limit is on kit requests rejected for eligibility, and the image itself never asks people to check their dresser model; that step appears only in the caption.",
+   "source_id": "ad-limit_891",
+   "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit."
+  },
+  {
+   "ad_variant_id": "ad_212",
+   "element": "still image",
+   "ask": "next edit that can be tested inside the clearance",
+   "proposed_change": "Keep the tilted white dresser with open drawers and the woman beside it as served. Add one on-image line in the empty grey area, 'Check your dresser model first', taken from the caption. Keep the caption 'Check your dresser model before you request IKEA's free wall-anchoring kit.' and the 'Learn More' button.",
+   "reason": "In the signed handoff in force, demonstration inventory requires the image to show the tilted dresser and open drawers, so the scene is locked. The limit is on kit requests rejected for eligibility, and the image itself never asks people to check their dresser model; that step appears only in the caption.",
+   "source_id": "ad-limit_898",
+   "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit."
+  },
+  {
+   "ad_variant_id": "ad_216",
+   "element": "still image",
+   "ask": "next test inside the approved language",
+   "proposed_change": "Keep the shared apparel photo (a model in a black polo on a plain light background) and add one on-image line in English, taken word for word from the approved body copy: 'Check the first-order offer in the app'. Keep the English body copy, the offer and the 'Shop Now' button exactly as served.",
+   "reason": "The signed handoff in force signs off only the English body copy and keeps the offer and button as served, so neither can be the test; the photo carries no text, so the first-order offer reaches viewers only through the copy. An on-image line in English, quoted from the approved copy, tests that inside the clearance.",
+   "source_id": "ad-limit_915",
+   "reference": "shared apparel photo, no on-image text"
+  },
+  {
+   "ad_variant_id": "ad_217",
+   "element": "still image",
+   "ask": "next test inside the approved language",
+   "proposed_change": "Keep the shared apparel photo (a model in a black polo on a plain light background) and add one on-image line in Telugu, taken word for word from the approved body copy: 'యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి'. Keep the Telugu body copy, the offer and the 'Shop Now' button unchanged.",
+   "reason": "The signed handoff in force requires the offer explanation in Telugu body copy, so the copy cannot be the test; the photo carries no text, so the first-order offer reaches viewers only through the copy. An on-image line in Telugu, quoted from the approved copy, tests that inside the clearance.",
+   "source_id": "ad-limit_922",
+   "reference": "shared apparel photo, no on-image text"
+  }
+ ]
+}
