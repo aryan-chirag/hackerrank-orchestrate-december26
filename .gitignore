@@ -1,0 +1,13 @@
+dataset/
+output.csv
+code/traces/
+code/out/
+code/evaluation/evaluation.md
+code/evaluation/evaluation.json
+code/evaluation/sample_regression.md
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+*.zip
+log.txt
