@@ -1,0 +1,74 @@
+{
+  "about": "Recorded peer-creative ideas, used when a request asks for an idea from a peer creative or for a brief for a new creative. Recorded during development: each idea comes from viewing each peer image and the client's image (or frames of the client's video, extracted locally with ffmpeg), and read the ad copy in ads.sqlite and the client's campaign brief. No model API was called. Each idea borrows a format or composition from the peer, never the peer's offer or claim. It changes only the client creative's visual, so it matches the proposed test, which varies the media and holds the copy and CTA fixed. Keyed by peer ad and client ad. The engine applies an idea only when the request names that peer and the idea's client ad is the test subject.",
+  "ideas": [
+    {
+      "peer_ad": "ad_95", "client_ad": "ad_92", "element": "still image",
+      "reference": "image: one large headline, 'Up to 40% off select styles', set above three New Balance shopping bags on a plain cream background",
+      "proposed_change": "Make one variant of ad_92 that changes only the still image: keep the Air Monarch IV and add one large headline above it in the New Balance layout, using ad_92's own line 'A trainer for days on and off the field.' instead of a discount.",
+      "reason": "The New Balance image leads with one short headline over a plain background. ad_92's image shows the shoe alone, with no words. Borrow the layout, not the 40% discount: the Nike brief names no discount. The copy and the Shop Now CTA stay as served."
+    },
+    {
+      "peer_ad": "ad_91", "client_ad": "ad_85", "element": "still image",
+      "reference": "image: one complete outfit (red embroidered blouse, cream skirt with a gold border, folded dupatta) laid flat on a white background, with no model",
+      "proposed_change": "Make one variant of ad_85 that changes only the still image: show one complete outfit laid flat on a plain background, as the Meesho first-order image does, in place of the single model shot.",
+      "reason": "The Meesho image shows every piece of one outfit at once, so a first-time shopper sees exactly what they would order. ad_85's image is a model in a black polo shirt. Borrow the product view, not the copy's 35% off, free delivery, cash-on-delivery or easy-returns claims: the Flipkart brief supports only its own first-order offer in serviceable PIN codes. The copy and the Shop Now CTA stay as served."
+    },
+    {
+      "peer_ad": "ad_122", "client_ad": "ad_117", "element": "opening shot",
+      "reference": "image: the reviewer holds one AeroClip earbud toward the camera in sharp focus while his face is blurred behind it; caption 'The Anker'",
+      "proposed_change": "Make one cut of ad_117 that opens on a hand holding one Soundgear Clip toward the camera in sharp focus, before the existing vlog footage.",
+      "reason": "The Anker image puts the product itself in focus in the hand. ad_117 opens on handheld vlog footage, and the clips are seen only later, on the ear. Its copy already invites 'a closer look at the fit'. Borrow the product-first framing, not the 'Mrwhosetheboss Tested' endorsement or the 'clearest calls' claim, which JBL has not made. The copy and the Shop now CTA stay as served."
+    },
+    {
+      "peer_ad": "ad_10", "client_ad": "ad_09", "element": "still image",
+      "reference": "image: the Garmin fenix 8 set on a large yellow tag shape against a blue holiday pattern with two gold Christmas baubles; headline 'Save $250'",
+      "proposed_change": "Make one variant of ad_09 that changes only the still image: keep the Apple Watch Series 12 and its headline, and place them in a holiday setting with Christmas ornaments, as the Best Buy image does.",
+      "reason": "The Best Buy image presents the watch as a holiday purchase. ad_09's image is a plain white product shot with no seasonal cue, although the Target brief targets the December gifting window. Borrow the holiday setting, not the '$250' saving: Target's offer is 5% with Target Circle Card, which stays in the copy. The copy and the Shop Now CTA stay as served."
+    },
+    {
+      "peer_ad": "ad_20", "client_ad": "ad_21", "element": "opening shot",
+      "reference": "image: the headline 'Chocolate Gifts Delivered to your Door' over a Christmas tree wrapped in a Lindt ribbon, with wrapped gift boxes at its base",
+      "proposed_change": "Make one cut of ad_21 that opens on the Cadbury bar itself, wrapped as a gift, before the presenter holds up the 'Send a free gift secretly' board.",
+      "reason": "The Lindt image shows the gifts themselves. ad_21 shows the Secret Santa Postal Service booth and the presenter's board, but never the bar that is sent. Borrow the visible gift, not 'delivered to your door' or Lindt's paid gift range: the Cadbury brief offers one free bar sent as an anonymous gift. The copy and the Learn More CTA stay as served."
+    },
+    {
+      "peer_ad": "ad_110", "client_ad": "ad_107", "element": "opening shot",
+      "reference": "image: two short lines, 'Easy to set up. Ready to sell.', on a plain white panel above a photo of a merchant handing over an order at a shop counter",
+      "proposed_change": "Make one cut of ad_107 that opens on a plain title card with two short lines in the Square style, using only steps ad_107 already names: 'Share your link. Complete your first test checkout.'",
+      "reason": "Square states the whole path in two short sentences before the photo. ad_107 opens on a talking head with one-word captions, so the task is not visible at the start. Do not borrow 'start selling today': the qualifying event is a test-mode checkout on the assigned Payment Link, not a live sale. The copy and the Sign Up CTA stay as served."
+    },
+    {
+      "peer_ad": "ad_44", "client_ad": "ad_41", "element": "opening shot",
+      "reference": "image: one chat bubble, 'You're glowing 10:01 AM', over a close-up of the phone",
+      "proposed_change": "Make one cut of ad_41 that opens on a single group-chat message bubble arriving on the Fold8 screen, before the cast discussion.",
+      "reason": "The Pixel image makes its messaging feature concrete with one familiar chat bubble on the device. ad_41 is about group chats carrying over, but it opens on the cast and shows the phone only in the closing product shot. Borrow the on-screen message, not the HiLight, Google Messages or WhatsApp claims, which are Google's. The copy and the Learn More CTA stay as served."
+    },
+    {
+      "peer_ad": "ad_105", "client_ad": "ad_102", "element": "still image",
+      "reference": "image: three Mint Series drinks grouped together under one 'Mint' script title, each topping visible",
+      "proposed_change": "Make one variant of ad_102 that changes only the still image: show both featured tiramisu teas, Da Hong Pao oolong and matcha, side by side with their toppings visible, as the Gong cha image groups its series.",
+      "reason": "ad_102's copy asks 'Which tiramisu tea are you picking up?' and offers oolong or matcha, but its image shows only the Da Hong Pao cup. The Gong cha image shows the whole series together. Borrow the lineup, not the mint flavour or the Christmas props. The copy stays as served; the ad has no CTA."
+    },
+    {
+      "peer_ad": "ad_78", "client_ad": "ad_75", "element": "still image",
+      "reference": "image: the E-Transit Custom at work, rear doors open and lit, being loaded by two people outside a shop, above the headline 'CLOCK IN, FULLY CHARGED'",
+      "proposed_change": "Make one variant of ad_75 that changes only the still image: show the Kangoo E-Tech electric at work, rear doors open, being loaded by its owner outside a business, in place of the studio shot.",
+      "reason": "The Ford Pro UK image shows the van in use by a small business. ad_75's image is the van alone in a grey studio. Borrow the working scene, not the '£5,000 Gov Plug-in Van Grant' line: the Renault brief does not offer it. The copy and the Learn More CTA stay as served."
+    },
+    {
+      "peer_ad": "ad_17", "client_ad": "ad_13", "element": "opening shot",
+      "reference": "image: a customer outdoors eating the breakfast sandwich and holding a Dunkin' iced coffee, with the first-person caption 'trying Dunkin’s $6 Meal Deal'",
+      "proposed_change": "Make one cut of ad_13 that replaces the opening caption 'Coffee break? We've got you.' with a first-person caption in the Dunkin' style, such as 'trying order-ahead pickup on my break', over the same opening shot.",
+      "reason": "The Dunkin' image is framed as a customer trying the product. ad_13 opens in the brand's voice. Borrow the first-person framing, not the $6 meal deal: the Starbucks brief has no price offer. The copy and the Install Now CTA stay as served."
+    }
+  ],
+  "briefs": [
+    {
+      "campaign_id": "campaign_17", "trigger": "brief for one new still-image ad", "peer_ad": "ad_78",
+      "element": "new still image: scene, headline and call to action",
+      "reference": "image: the E-Transit Custom at work, rear doors open and lit, being loaded by two people outside a shop, above the headline 'CLOCK IN, FULLY CHARGED'",
+      "proposed_change": "Scene: a white Kangoo E-Tech electric parked outside a small business in Greater London, rear doors open, with the owner loading the day's stock or tools, so a small-fleet owner sees the van doing their kind of work. Headline: 'Run a small fleet? See how the Kangoo E-Tech electric fits your workday.' Call to action: Book Now, to book a test drive with a participating Renault dealer.",
+      "reason": "Detail worth borrowing: Ford Pro UK's E-Transit Custom image (ad_78) shows the van in use, being loaded at a shop. Renault's current images show the van alone: ad_75 in a grey studio, ad_76 parked by a building. Seeing it at work may help an owner-operator picture it on their own route before booking. The headline and the Book Now action reuse ad_76's approved copy, which leads to the qualifying test drive. Do not borrow the £5,000 Plug-in Van Grant (ad_78) or the 72-hour test drive (ad_77, Ranger): the Renault brief offers neither."
+    }
+  ]
+}
