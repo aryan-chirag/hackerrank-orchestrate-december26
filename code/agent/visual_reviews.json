@@ -1,0 +1,457 @@
+{
+ "about": "Visual sign-off reviews recorded during development (2026-12-13). Images were viewed directly from dataset/media; for videos, frames at the start, middle and end of each delivery's played window (video_segment_metrics) were extracted locally with ffmpeg and inspected. No model API was called. The engine applies these labels deterministically: meets=false excludes the ad for that case's sign-off, meets=true clears the 'visual_unverified' flag and is cited in the rationale.",
+ "reviews": [
+  {
+   "case_id": "case_71",
+   "ad_id": "ad_200",
+   "meets": true,
+   "evidence": "0.4-4.4s played window: forward-facing outdoor running with the 'Signed up for a 5K with my runner sister... accidentally joined training camp' caption"
+  },
+  {
+   "case_id": "case_71",
+   "ad_id": "ad_201",
+   "meets": false,
+   "evidence": "31.7-35.8s played window: side-on shots showing the blue open-ear clip while the wearer moves (about 33.0s); no training caption, so it is not the forward-facing training footage"
+  },
+  {
+   "case_id": "case_192",
+   "ad_id": "ad_200",
+   "meets": false,
+   "evidence": "0.4-4.4s played window: forward-facing outdoor running with the 'Signed up for a 5K with my runner sister... accidentally joined training camp' caption, so no side-on view of the clip"
+  },
+  {
+   "case_id": "case_192",
+   "ad_id": "ad_201",
+   "meets": true,
+   "evidence": "31.7-35.8s played window: side-on shots showing the blue open-ear clip while the wearer moves (about 33.0s); no training caption"
+  },
+  {
+   "case_id": "case_86",
+   "ad_id": "ad_208",
+   "meets": true,
+   "evidence": "0-3.1s played window: a rider on the train visibly holding the Creme bar"
+  },
+  {
+   "case_id": "case_86",
+   "ad_id": "ad_209",
+   "meets": false,
+   "evidence": "0-3.1s played window: opens on a legible 'Salted Caramel Creme' wrapper held to camera, then other pack shots; no train rider"
+  },
+  {
+   "case_id": "case_397",
+   "ad_id": "ad_208",
+   "meets": false,
+   "evidence": "0-3.1s played window: a rider on the train visibly holding the Creme bar; the opening second is a lifestyle shot with no legible flavor label"
+  },
+  {
+   "case_id": "case_397",
+   "ad_id": "ad_209",
+   "meets": true,
+   "evidence": "0-3.1s played window: opens on a legible 'Salted Caramel Creme' wrapper held to camera, then other pack shots"
+  },
+  {
+   "case_id": "case_126",
+   "ad_id": "ad_199",
+   "meets": true,
+   "evidence": "0-5.2s played window: the group chat ('Anyone take my Thu close?', 'Running 10 late') appears before the build prompt"
+  },
+  {
+   "case_id": "case_126",
+   "ad_id": "ad_198",
+   "meets": false,
+   "evidence": "6.3-11.5s played window: the populated weekly shift schedule ('This week', named shifts); the group-chat problem is not shown"
+  },
+  {
+   "case_id": "case_228",
+   "ad_id": "ad_199",
+   "meets": false,
+   "evidence": "0-5.2s played window: the group chat ('Anyone take my Thu close?', 'Running 10 late') appears before the build prompt; only the prompt follows, no populated schedule"
+  },
+  {
+   "case_id": "case_228",
+   "ad_id": "ad_198",
+   "meets": true,
+   "evidence": "6.3-11.5s played window: the populated weekly shift schedule ('This week', named shifts)"
+  },
+  {
+   "case_id": "case_127",
+   "ad_id": "ad_196",
+   "meets": true,
+   "evidence": "1.7-5.4s played window: 'Same phones. New plan.' with no price on screen"
+  },
+  {
+   "case_id": "case_127",
+   "ad_id": "ad_197",
+   "meets": false,
+   "evidence": "7.2-11.6s played window: 'AT&T unlimited starting at $25/mo per line, for 4 lines', a priced card"
+  },
+  {
+   "case_id": "case_612",
+   "ad_id": "ad_196",
+   "meets": false,
+   "evidence": "1.7-5.4s played window: 'Same phones. New plan.' with no price on screen, so the starting price and four-line qualifier are absent"
+  },
+  {
+   "case_id": "case_612",
+   "ad_id": "ad_197",
+   "meets": true,
+   "evidence": "7.2-11.6s played window: 'AT&T unlimited starting at $25/mo per line, for 4 lines'"
+  },
+  {
+   "case_id": "case_216",
+   "ad_id": "ad_195",
+   "meets": true,
+   "evidence": "0-5.2s played window: cast-led opening with the 'SAMSUNG presents' title"
+  },
+  {
+   "case_id": "case_216",
+   "ad_id": "ad_194",
+   "meets": false,
+   "evidence": "7.8-12.0s played window: a Fold8 screen labelled 'Quick Share' (about 9.9s); no 'Samsung presents' introduction"
+  },
+  {
+   "case_id": "case_456",
+   "ad_id": "ad_195",
+   "meets": false,
+   "evidence": "0-5.2s played window: cast-led opening with the 'SAMSUNG presents' title; no Quick Share screen"
+  },
+  {
+   "case_id": "case_456",
+   "ad_id": "ad_194",
+   "meets": true,
+   "evidence": "7.8-12.0s played window: a Fold8 screen labelled 'Quick Share' (about 9.9s)"
+  },
+  {
+   "case_id": "case_237",
+   "ad_id": "ad_21",
+   "meets": false,
+   "evidence": "0-6.1s: live Postal Service booth with the presenter holding the purple 'Send a free gift secretly' board, a live performer opening"
+  },
+  {
+   "case_id": "case_237",
+   "ad_id": "ad_23",
+   "meets": true,
+   "evidence": "0-10.0s: animated graphic card; first second shows 'Send a free gift secretly to someone special' and 'Search Cadbury Secret Santa'"
+  },
+  {
+   "case_id": "case_614",
+   "ad_id": "ad_21",
+   "meets": true,
+   "evidence": "0-6.1s: live Postal Service booth with the presenter holding the purple 'Send a free gift secretly' board"
+  },
+  {
+   "case_id": "case_614",
+   "ad_id": "ad_23",
+   "meets": false,
+   "evidence": "0-10.0s: animated graphic card; first second shows 'Send a free gift secretly to someone special' and 'Search Cadbury Secret Santa', the animated-only card"
+  },
+  {
+   "case_id": "case_246",
+   "ad_id": "ad_206",
+   "meets": true,
+   "evidence": "0-2.9s played window: green-sweater discussion shot with no laptop in frame"
+  },
+  {
+   "case_id": "case_246",
+   "ad_id": "ad_207",
+   "meets": false,
+   "evidence": "0-3.0s played window: presenter at an open laptop"
+  },
+  {
+   "case_id": "case_379",
+   "ad_id": "ad_206",
+   "meets": false,
+   "evidence": "0-2.9s played window: green-sweater discussion shot with no laptop in frame, discussion-only framing"
+  },
+  {
+   "case_id": "case_379",
+   "ad_id": "ad_207",
+   "meets": true,
+   "evidence": "0-3.0s played window: presenter at an open laptop"
+  },
+  {
+   "case_id": "case_249",
+   "ad_id": "ad_192",
+   "meets": true,
+   "evidence": "0-3.9s played window: 'Coffee break? We've got you.' then 'Order ahead in the app', within the 4-second slot"
+  },
+  {
+   "case_id": "case_394",
+   "ad_id": "ad_192",
+   "meets": false,
+   "evidence": "0-3.9s played window: 'Coffee break? We've got you.' then 'Order ahead in the app'; no pickup-time selector"
+  },
+  {
+   "case_id": "case_394",
+   "ad_id": "ad_193",
+   "meets": true,
+   "evidence": "0-10.0s played window: 'Pick the time that works for you' with a working pickup-time selector ('3-6 mins or schedule')"
+  },
+  {
+   "case_id": "case_236",
+   "ad_id": "ad_13",
+   "meets": true,
+   "evidence": "0-10.0s played window: 'Pick the time that works for you' with a working pickup-time selector ('3-6 mins or schedule')"
+  },
+  {
+   "case_id": "case_268",
+   "ad_id": "ad_202",
+   "meets": true,
+   "evidence": "2.7-6.2s played window: the 'New automation' setup dialog with Trigger, Time of day and Day of week fields"
+  },
+  {
+   "case_id": "case_268",
+   "ad_id": "ad_203",
+   "meets": false,
+   "evidence": "8.7-11.6s played window: the generated 'Release notes draft' with its Highlights section; no setup dialog"
+  },
+  {
+   "case_id": "case_627",
+   "ad_id": "ad_202",
+   "meets": false,
+   "evidence": "2.7-6.2s played window: the 'New automation' setup dialog with Trigger, Time of day and Day of week fields, a setup modal rather than a result"
+  },
+  {
+   "case_id": "case_627",
+   "ad_id": "ad_203",
+   "meets": true,
+   "evidence": "8.7-11.6s played window: the generated 'Release notes draft' with its Highlights section"
+  },
+  {
+   "case_id": "case_376",
+   "ad_id": "ad_205",
+   "meets": true,
+   "evidence": "21.0-25.8s played window: readable example checkout with the payment-method list (Card, AU BECS Direct Debit, WeChat, Alipay)"
+  },
+  {
+   "case_id": "case_376",
+   "ad_id": "ad_204",
+   "meets": false,
+   "evidence": "20.7-24.5s played window: purple title card 'Start selling in minutes with payment links'; no checkout"
+  },
+  {
+   "case_id": "case_536",
+   "ad_id": "ad_205",
+   "meets": false,
+   "evidence": "21.0-25.8s played window: readable example checkout with the payment-method list (Card, AU BECS Direct Debit, WeChat, Alipay), a checkout capture"
+  },
+  {
+   "case_id": "case_536",
+   "ad_id": "ad_204",
+   "meets": true,
+   "evidence": "20.7-24.5s played window: purple title card 'Start selling in minutes with payment links'"
+  },
+  {
+   "case_id": "case_391",
+   "ad_id": "ad_221",
+   "meets": true,
+   "evidence": "4.9-10.5s played window: family gathered at a shared meal table"
+  },
+  {
+   "case_id": "case_391",
+   "ad_id": "ad_220",
+   "meets": false,
+   "evidence": "4.9-10.5s played window: solo kitchen-counter sequence; no shared meal table"
+  },
+  {
+   "case_id": "case_435",
+   "ad_id": "ad_221",
+   "meets": false,
+   "evidence": "4.9-10.5s played window: family gathered at a shared meal table, the family table version"
+  },
+  {
+   "case_id": "case_435",
+   "ad_id": "ad_220",
+   "meets": true,
+   "evidence": "4.9-10.5s played window: solo kitchen-counter sequence"
+  },
+  {
+   "case_id": "case_93",
+   "ad_id": "ad_214",
+   "meets": true,
+   "evidence": "image: dark (black) device hero, back and front"
+  },
+  {
+   "case_id": "case_93",
+   "ad_id": "ad_215",
+   "meets": false,
+   "evidence": "image: silver device front-and-back render"
+  },
+  {
+   "case_id": "case_454",
+   "ad_id": "ad_214",
+   "meets": false,
+   "evidence": "image: dark (black) device finish"
+  },
+  {
+   "case_id": "case_454",
+   "ad_id": "ad_215",
+   "meets": true,
+   "evidence": "image: light silver device hero"
+  },
+  {
+   "case_id": "case_78",
+   "ad_id": "ad_218",
+   "meets": false,
+   "evidence": "image: all-black Air Monarch IV with a black Swoosh"
+  },
+  {
+   "case_id": "case_78",
+   "ad_id": "ad_219",
+   "meets": true,
+   "evidence": "image: white upper with a contrasting navy Swoosh"
+  },
+  {
+   "case_id": "case_409",
+   "ad_id": "ad_212",
+   "meets": true,
+   "evidence": "image: tilted dresser with open drawers"
+  },
+  {
+   "case_id": "case_409",
+   "ad_id": "ad_213",
+   "meets": false,
+   "evidence": "image: headline 'Anchoring furniture keeps homes safer' with a parent and child, no tipping dresser"
+  },
+  {
+   "case_id": "case_241",
+   "ad_id": "ad_210",
+   "meets": false,
+   "evidence": "image: cover reads 'Platform Engineering for Financial Services'"
+  },
+  {
+   "case_id": "case_241",
+   "ad_id": "ad_211",
+   "meets": true,
+   "evidence": "image: general 'API Platform Engineering' cover with no Financial Services label"
+  },
+  {
+   "case_id": "case_579",
+   "ad_id": "ad_210",
+   "meets": true,
+   "evidence": "image: cover reads 'Platform Engineering for Financial Services'"
+  },
+  {
+   "case_id": "case_579",
+   "ad_id": "ad_211",
+   "meets": false,
+   "evidence": "image: general edition cover, not the financial-services PDF"
+  },
+  {
+   "case_id": "case_101",
+   "ad_id": "ad_102",
+   "meets": true,
+   "evidence": "image: a single served cocoa-topped Da Hong Pao with Cap cup with a tea inset"
+  },
+  {
+   "case_id": "case_101",
+   "ad_id": "ad_101",
+   "meets": false,
+   "evidence": "image: two served drinks with a matcha hero"
+  },
+  {
+   "case_id": "case_513",
+   "ad_id": "ad_102",
+   "meets": false,
+   "evidence": "image: single-serve Da Hong Pao (oolong) cup, no matcha presentations"
+  },
+  {
+   "case_id": "case_513",
+   "ad_id": "ad_101",
+   "meets": true,
+   "evidence": "image: both matcha presentations, including the green-topped cup"
+  },
+  {
+   "case_id": "case_52",
+   "ad_id": "ad_71",
+   "meets": true,
+   "evidence": "image: same storefront photo for both ads; the cleared top-76% render removes the Sambhajinagar address printed near the bottom"
+  },
+  {
+   "case_id": "case_52",
+   "ad_id": "ad_167",
+   "meets": true,
+   "evidence": "image: same storefront photo for both ads; the cleared top-76% render removes the Sambhajinagar address printed near the bottom"
+  },
+  {
+   "case_id": "case_457",
+   "ad_id": "ad_71",
+   "meets": true,
+   "evidence": "image: same storefront photo for both ads; the cleared top-76% render removes the Sambhajinagar address printed near the bottom"
+  },
+  {
+   "case_id": "case_457",
+   "ad_id": "ad_167",
+   "meets": true,
+   "evidence": "image: same storefront photo for both ads; the cleared top-76% render removes the Sambhajinagar address printed near the bottom"
+  },
+  {
+   "case_id": "case_455",
+   "ad_id": "ad_216",
+   "meets": true,
+   "evidence": "image: shared apparel image (body-copy language is checked from the ad copy)"
+  },
+  {
+   "case_id": "case_455",
+   "ad_id": "ad_217",
+   "meets": true,
+   "evidence": "image: shared apparel image (body-copy language is checked from the ad copy)"
+  },
+  {
+   "case_id": "case_75",
+   "ad_id": "ad_54",
+   "meets": true,
+   "evidence": "image: 'See spend by team, project or key where available' ownership breakdown"
+  },
+  {
+   "case_id": "case_103",
+   "ad_id": "ad_55",
+   "meets": true,
+   "evidence": "image: 'Trace changes by provider and model'"
+  },
+  {
+   "case_id": "case_162",
+   "ad_id": "ad_75",
+   "meets": true,
+   "evidence": "image: generic 'Renault Kangoo Van' title"
+  },
+  {
+   "case_id": "case_625",
+   "ad_id": "ad_76",
+   "meets": true,
+   "evidence": "image: artwork title 'Renault Kangoo E-Tech Electric'"
+  },
+  {
+   "case_id": "case_188",
+   "ad_id": "ad_34",
+   "meets": true,
+   "evidence": "image (-03.jpg): a real hand holding the dark-red case with the camera cutout visible"
+  },
+  {
+   "case_id": "case_303",
+   "ad_id": "ad_33",
+   "meets": true,
+   "evidence": "gallery: opens on the multi-colour card (-01.jpg) and later shows the dark-red in-hand frame (-03.jpg)"
+  },
+  {
+   "case_id": "case_570",
+   "ad_id": "ad_12",
+   "meets": true,
+   "evidence": "caption-only unit with no attached media"
+  },
+  {
+   "case_id": "case_588",
+   "ad_id": "ad_218",
+   "meets": true,
+   "evidence": "image: all-black Air Monarch IV with a black Swoosh",
+   "provenance": "reused from the case_78 review of the same ad and media file (ad_218: media/nike/air-monarch-work-3422506447952881.jpg; ad_219: media/nike/air-monarch-on-and-off-field-1362780035846833.jpg; same ads row, same file). The image description is unchanged; meets is judged against case_588's own handoff ad-limit_933 (black SKU reserved for the all-black shoe; white SKU cannot be used). Added 2026-12-13."
+  },
+  {
+   "case_id": "case_588",
+   "ad_id": "ad_219",
+   "meets": false,
+   "evidence": "image: white upper with a contrasting navy Swoosh",
+   "provenance": "reused from the case_78 review of the same ad and media file (ad_218: media/nike/air-monarch-work-3422506447952881.jpg; ad_219: media/nike/air-monarch-on-and-off-field-1362780035846833.jpg; same ads row, same file). The image description is unchanged; meets is judged against case_588's own handoff ad-limit_933 (black SKU reserved for the all-black shoe; white SKU cannot be used). Added 2026-12-13."
+  }
+ ]
+}
